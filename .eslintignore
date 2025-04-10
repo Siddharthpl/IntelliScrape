@@ -6,4 +6,5 @@ build/
 *.d.ts
 *.js
 *.mjs
-*.cjs 
+*.cjs
+lib/workflow/executor/*.ts 
